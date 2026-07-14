@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience Gusto - Premium artisanal dining and gourmet dishes made with locally-sourced organic ingredients. Book your reservation online today.">
+    <title>Gusto | Modern Culinary & Artisanal Dining</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">G</span>usto
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#experience" class="nav-link">Our Story</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#chef" class="nav-link">The Chef</a></li>
+                    <li><a href="#reservation" class="nav-link">Reservations</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#reservation" class="btn btn-primary btn-nav">Book Table</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-container animate-fade-in">
+                    <span class="badge-gold">★ 4.9 Rating</span>
+                    <span class="badge-text">Gourmet Gastronomy</span>
+                </div>
+                <h1 class="hero-title animate-slide-up">
+                    Artisan <span class="gradient-text">Flavors</span> Crafted with Love
+                </h1>
+                <p class="hero-subtitle animate-slide-up-delay">
+                    Indulge in a premium culinary journey where organic locally-sourced ingredients meet modern gastronomic techniques. Made for true epicureans.
+                </p>
+                <div class="hero-actions animate-slide-up-delay-2">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reservation" class="btn btn-secondary">Reserve Table</a>
+                </div>
+                <div class="hero-stats animate-fade-in-delay">
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Organic</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Signature Dishes</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Master Chefs</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="assets/hero_dish.png" alt="Signature roasted salmon gourmet dish" class="hero-main-img">
+                    <div class="floating-card card-top">
+                        <div class="icon-circle">🌱</div>
+                        <div>
+                            <h4>100% Fresh</h4>
+                            <p>Direct from local farms</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-bottom">
+                        <div class="icon-circle">👨‍🍳</div>
+                        <div>
+                            <h4>Master Chef Crafted</h4>
+                            <p>Exquisite flavors</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Experience Section -->
+    <section class="experience-section" id="experience">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">The Gusto Way</span>
+                <h2 class="section-title">An Unforgettable Culinary Experience</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Artisanal Quality</h3>
+                    <p>Every single plate is crafted as a masterpiece by our experienced culinary artists using slow-cooking and precision techniques.</p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Locally Sourced</h3>
+                    <p>We work exclusively with local biological farmers and sustainable fisheries to acquire the freshest harvest every single morning.</p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="3" width="15" height="13" rx="2" ry="2"/>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3>Bespoke Delivery</h3>
+                    <p>Our custom temperature-regulated delivery fleet ensures that your luxury dishes arrive at your doorstep in pristine condition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Exquisite Taste</span>
+                <h2 class="section-title">Discover Our Signature Menu</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <!-- Filter Categories -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Dishes</button>
+                <button class="filter-btn" data-filter="signature">Signature</button>
+                <button class="filter-btn" data-filter="greenery">Greenery</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                
+                <!-- Menu Item 1 (Signature) -->
+                <div class="menu-item show" data-category="signature">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/menu_pasta.png" alt="Truffle Tagliatelle" class="menu-img">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Truffle Tagliatelle</h3>
+                            <span class="menu-price">$28</span>
+                        </div>
+                        <p class="menu-description">Fresh house-made tagliatelle tossed in rich Périgord truffle butter, finished with shaved black truffles and aged Parmigiano.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.9 (120+ reviews)</span>
+                            <button class="order-btn" aria-label="Add Truffle Tagliatelle to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 (Signature) -->
+                <div class="menu-item show" data-category="signature">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/hero_dish.png" alt="Herb-Crusted Salmon" class="menu-img">
+                        <span class="menu-badge">Chef Special</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Herb-Crusted Salmon</h3>
+                            <span class="menu-price">$34</span>
+                        </div>
+                        <p class="menu-description">Atlantic salmon filet coated in wild herbs, served over organic creamed parsnip puree and microgreens.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.8 (85 reviews)</span>
+                            <button class="order-btn" aria-label="Add Herb-Crusted Salmon to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 (Greenery) -->
+                <div class="menu-item show" data-category="greenery">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/menu_salad.png" alt="Avocado Superfood Bowl" class="menu-img">
+                        <span class="menu-badge">Vegan</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Avocado Superfood Bowl</h3>
+                            <span class="menu-price">$19</span>
+                        </div>
+                        <p class="menu-description">Organic avocado, black quinoa, roasted baby sweet potato, microgreens, and toasted seeds with citrus-tahini dressing.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.7 (94 reviews)</span>
+                            <button class="order-btn" aria-label="Add Avocado Superfood Bowl to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 (Greenery) -->
+                <div class="menu-item show" data-category="greenery">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/menu_salad.png" alt="Beetroot Carpaccio" class="menu-img">
+                        <span class="menu-badge">Vegetarian</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Beetroot Carpaccio</h3>
+                            <span class="menu-price">$16</span>
+                        </div>
+                        <p class="menu-description">Paper-thin roasted golden beets, arugula, whipped French goat cheese, candied walnuts, and aged balsamic glaze.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.6 (50 reviews)</span>
+                            <button class="order-btn" aria-label="Add Beetroot Carpaccio to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 (Desserts) -->
+                <div class="menu-item show" data-category="desserts">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/menu_dessert.png" alt="Decadent Lava Cake" class="menu-img">
+                        <span class="menu-badge">Indulgent</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Decadent Lava Cake</h3>
+                            <span class="menu-price">$14</span>
+                        </div>
+                        <p class="menu-description">Rich Belgian dark chocolate lava cake with a warm flowing center, served with raspberry coulis and vanilla bean gelato.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.9 (150+ reviews)</span>
+                            <button class="order-btn" aria-label="Add Decadent Lava Cake to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 (Desserts) -->
+                <div class="menu-item show" data-category="desserts">
+                    <div class="menu-img-wrapper">
+                        <img src="assets/menu_dessert.png" alt="Saffron Crème Brûlée" class="menu-img">
+                        <span class="menu-badge">New</span>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-item-title">Saffron Crème Brûlée</h3>
+                            <span class="menu-price">$15</span>
+                        </div>
+                        <p class="menu-description">Rich baked saffron custard with a caramelized glass sugar crust, infused with orange blossom extract.</p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">★ 4.8 (37 reviews)</span>
+                            <button class="order-btn" aria-label="Add Saffron Crème Brûlée to order">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef's Showcase / Philosophy -->
+    <section class="chef-section" id="chef">
+        <div class="chef-container">
+            <div class="chef-visual">
+                <div class="chef-image-container">
+                    <img src="assets/chef_cooking.png" alt="Chef putting finishing touches on plate" class="chef-img">
+                    <div class="chef-card">
+                        <h4>Chef Alexander Gusto</h4>
+                        <p>Executive Head Chef & Founder</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chef-content">
+                <span class="section-subtitle">Artistry in Motion</span>
+                <h2 class="section-title">"Food is an art form that speaks directly to the soul"</h2>
+                <div class="title-divider"></div>
+                
+                <p class="chef-philosophy">
+                    We believe that culinary art is more than just combining ingredients. It is a harmonious dialogue between nature, technique, and emotion. Every dish we create has a story to tell, a memory to evoke, and an experience to share.
+                </p>
+                <p class="chef-philosophy-sub">
+                    Our kitchen operates on the principles of sustainability and culinary innovation. By retaining the natural purity of farm-fresh ingredients while applying modern gastronomy, we offer you a sensory escape.
+                </p>
+                
+                <div class="chef-signature">
+                    <span class="sig-text">A. Gusto</span>
+                    <span class="sig-label">Chef's Endorsement</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="section-container">
+            <div class="reservation-grid">
+                
+                <div class="reservation-info">
+                    <span class="section-subtitle">Reserve a Table</span>
+                    <h2 class="section-title">Join Us for a Unique Culinary Experience</h2>
+                    <div class="title-divider"></div>
+                    <p>
+                        Due to limited seating in our dining room, we recommend booking your dining table in advance. For special events, private dinners, or parties larger than 8, please contact our concierge service directly.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>482 Gourmet Boulevard, Culinary District</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h4>Contact</h4>
+                                <p>+1 (555) 739-8472 / concierge@gusto.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕒</span>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Sun: 5:00 PM - 11:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-card-form">
+                    <h3>Secure Your Table</h3>
+                    <form id="reservationForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="bookingName">Full Name</label>
+                            <input type="text" id="bookingName" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bookingEmail">Email Address</label>
+                            <input type="email" id="bookingEmail" class="form-control" placeholder="yourname@example.com" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingGuests">Guests</label>
+                                <select id="bookingGuests" class="form-control" required>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="8">8 Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookingDate">Date</label>
+                                <input type="date" id="bookingDate" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bookingTime">Time Slot</label>
+                            <select id="bookingTime" class="form-control" required>
+                                <option value="17:00">5:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="21:30">9:30 PM</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Reviews</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <!-- Testimonial Carousel -->
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "The Truffle Tagliatelle was absolutely sensational! The flavors were incredibly balanced and the atmosphere is wonderfully sophisticated. A true gem of a restaurant."
+                        </p>
+                        <h4 class="guest-name">Eleanor Vance</h4>
+                        <span class="guest-role">Verified Gourmet Enthusiast</span>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "Gusto delivers fine dining quality to the home. The salmon dish arrived warm, beautifully presented, and tasting exactly like it would at a five-star dining table."
+                        </p>
+                        <h4 class="guest-name">Marcus Bennett</h4>
+                        <span class="guest-role">Food Critic</span>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "The booking process was seamless, and the staff treated us like royalty. Every bite of the saffron crème brûlée was pure luxury. Highly recommended!"
+                        </p>
+                        <h4 class="guest-name">Sofia Rodriguez</h4>
+                        <span class="guest-role">Local Resident</span>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous Testimonial">←</button>
+                    <div class="slider-dots" id="sliderDots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-arrow next" id="sliderNext" aria-label="Next Testimonial">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo"><span class="logo-accent">G</span>usto</a>
+                <p class="footer-desc">
+                    Refined culinary experiences for discerning epicureans. Combining organic ingredients with masterful culinary craftsmanship.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="Yelp">YP</a>
+                </div>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#experience">Our Story</a></li>
+                    <li><a href="#menu">Signature Menu</a></li>
+                    <li><a href="#chef">The Chef</a></li>
+                    <li><a href="#reservation">Reservations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Epicurean Newsletter</h4>
+                <p>Subscribe to receive news about seasonal tasting menus, chef masterclasses, and exclusive events.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gusto Culinary. All Rights Reserved. Crafted for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Reservation Booking Confirmation Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <div class="success-icon">✓</div>
+                <h2>Table Reserved Successfully!</h2>
+            </div>
+            <div class="modal-body" id="modalDetails">
+                <!-- Details injected via JavaScript -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modalConfirmBtn">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Sliding Cart / Mini-order Panel -->
+    <div class="order-panel" id="orderPanel">
+        <div class="panel-header">
+            <h3>Your Order Selection</h3>
+            <button class="panel-close" id="panelClose">&times;</button>
+        </div>
+        <div class="panel-body" id="panelItems">
+            <!-- Selected items appear here -->
+            <p class="empty-message">No signature dishes added to your selection yet.</p>
+        </div>
+        <div class="panel-footer" id="panelFooter" style="display: none;">
+            <div class="total-row">
+                <span>Total Est.</span>
+                <span class="total-price" id="panelTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Request Delivery Now</button>
+        </div>
+    </div>
+
+    <!-- Floating Order Trigger Button -->
+    <button class="floating-order-trigger" id="floatingOrderTrigger" aria-label="Open current order selection">
+        <span class="trigger-icon">🛒</span>
+        <span class="trigger-count" id="triggerCount">0</span>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
